@@ -1,0 +1,54 @@
+[
+  {
+    "id": "demo-1",
+    "type": "Hilang",
+    "itemName": "Dompet warna pink",
+    "category": "Aksesori",
+    "date": "2026-12-12",
+    "location": "Kantin Kampus",
+    "description": "Dompet kecil warna pink dengan gantungan pita putih.",
+    "reporter": "Nadia",
+    "email": "nadia@gmail.com",
+    "phone": "081234567890",
+    "emoji": "👛"
+  },
+  {
+    "id": "demo-2",
+    "type": "Ditemukan",
+    "itemName": "Tumbler putih",
+    "category": "Lainnya",
+    "date": "2026-12-13",
+    "location": "Perpustakaan lantai 1",
+    "description": "Tumbler putih polos tertinggal di meja dekat jendela.",
+    "reporter": "Rani",
+    "email": "rani@gmail.com",
+    "phone": "081298765432",
+    "emoji": "🥤"
+  },
+  {
+    "id": "demo-3",
+    "type": "Hilang",
+    "itemName": "Kartu mahasiswa",
+    "category": "Dokumen",
+    "date": "2026-12-11",
+    "location": "Area parkir motor",
+    "description": "Kartu mahasiswa atas nama pemilik.",
+    "reporter": "Dimas",
+    "email": "dimas@gmail.com",
+    "phone": "081277788899",
+    "emoji": "🪪"
+  },
+  {
+    "id": "demo-4",
+    "type": "Ditemukan",
+    "itemName": "Kunci motor",
+    "category": "Aksesori",
+    "date": "2026-12-10",
+    "location": "Selasar gedung B",
+    "description": "Satu kunci motor dengan gantungan karakter kecil.",
+    "reporter": "Alya",
+    "email": "alya@gmail.com",
+    "phone": "081255566677",
+    "emoji": "🔑"
+  }
+]
